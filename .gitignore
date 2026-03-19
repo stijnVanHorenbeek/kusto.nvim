@@ -1,3 +1,23 @@
+# macOS
+.DS_Store
+# Neovim swap/backup
+*.swp
+*.swo
+*~
+.Session.vim
+# Lua tooling
+.luarocks/
+.rocks/
+lua_modules/
+# Tests / coverage
+coverage/
+.coverage*
+luacov.stats.out
+luacov.report.out
+# Build/dist
+dist/
+tmp/
+
 # Compiled Lua sources
 luac.out
 
